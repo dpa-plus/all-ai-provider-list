@@ -1,0 +1,15 @@
+{
+  "name": "Tokenlane",
+  "slug": "tokenlane",
+  "category": "Gateway",
+  "website": "https://tokenlane.de",
+  "api_base_url": "https://api.tokenlane.de/v1",
+  "popular_models": [
+    "tokenlane/allround",
+    "deepseek/deepseek-v4.1-flash",
+    "moonshotai/kimi-k3.1-pro"
+  ],
+  "env_variable": "TOKENLANE_API_KEY",
+  "openai_compatible": true,
+  "notes": "European gateway for business workspaces with model routing and per-key spending limits."
+}
